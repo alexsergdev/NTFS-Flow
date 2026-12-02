@@ -53,4 +53,4 @@
 ## 💻 Системні вимоги
 - **ОС:** macOS 13.0 (Ventura) або новіша (Sonoma, Sequoia та новіші).
 - **Процесор:** Apple Silicon (M1–M4) та Intel Mac (Universal `arm64` + `x86_64`).
-- **Мови інтерфейсу:** Українська та English.
+- **Мови інтерфейсу:** Українська, English, Türkçe, Русский, Polski.
